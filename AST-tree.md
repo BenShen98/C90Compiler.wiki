@@ -127,7 +127,7 @@
 - astPtr: left? // optional
 - adtPtr: right // direct declarator
 
-#### direct_declarator
+#### direct_declarator ????
 - enum: type { identifier, declarator,
 - union: left {string, astPtr}
 - astPtr: right? // [] or ()  
