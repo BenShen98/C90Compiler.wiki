@@ -76,7 +76,8 @@
 - 
 
 #### declaration_specifiers
-- 
+- astPtr: right? // the child declaration_specifiers
+- astPtr: left // one of storage_class_specifier, type_specifier
 
 #### init_declarator_list
 - 
@@ -85,10 +86,10 @@
 - 
 
 #### storage_class_specifier
-- 
+- enum: type {typedef, extern} //not support static, auto, register
 
 #### type_specifier
-- 
+- enum: type { void,char,int,long,float,double,signed,unsigned,struct,enum}
 
 #### struct_or_union_specifier
 - 
@@ -120,14 +121,16 @@
 #### enumerator
 - 
 
-#### type_qualifier
-- 
+#### type_qualifier // Not implemented 
 
 #### declarator
-- 
+- astPtr: left? // optional
+- adtPtr: right // direct declarator
 
 #### direct_declarator
-- 
+- enum: type { identifier, declarator,
+- union: left {string, astPtr}
+- astPtr: right? // [] or ()  
 
 #### pointer
 - 
@@ -199,11 +202,10 @@
 - astPtr: data
 
 #### function_definition
-- astPtr: declaration_specifier
-- astPtr: declarator
-- astPtr: data
-- astPtr: data
-- astPtr: data
+- astPtr: declaration_specifier?
+- astPtr: declarator?
+- astPtr: declaration_list?
+- astPtr: compound_statement
 
 # pseudocode
 #### parent tree (interface)
