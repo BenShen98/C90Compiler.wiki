@@ -191,17 +191,19 @@
 - 
 
 #### translation_unit
-- 
+- astPtr: right 
+- astPtr: left
 
 #### external_declaration
-- 
+- enum: type {fun_def, declar}
+- astPtr: data
 
 #### function_definition
-- 
-
-
-
-
+- astPtr: declaration_specifier
+- astPtr: declarator
+- astPtr: data
+- astPtr: data
+- astPtr: data
 
 # pseudocode
 #### parent tree (interface)
