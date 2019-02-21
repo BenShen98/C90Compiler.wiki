@@ -1,5 +1,9 @@
 # Responsibility
 
+##  void py(std::string& dst)
+The dst is the return variable, dst may be overridden during the function call.
+- dst SHOULD be an empty string input
+
 ## functions
 ```c
 int foo(int x, int y){...}
