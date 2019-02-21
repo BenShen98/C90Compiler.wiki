@@ -10,6 +10,6 @@ def foo(x,y):
    ...
 ```
 In example above
-- `def `,`:` belong to function_definition
+- `def `,`:`,`\t` belong to function_definition **INCLUDING the `\t`**
 - `foo(x,y)` belong to declarator
-- `\t...` belong to compound_statement **INCLUDING the `\t`**
+- `...` belong to compound_statement **EXCLUDING the `\t`**
