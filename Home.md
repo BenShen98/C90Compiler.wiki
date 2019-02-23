@@ -24,3 +24,14 @@
   std::cout << (int)x << "!\n"; // unsigned char ->  unsigned int -> int (NOT SURE, default case), return 255
   std::cout << (int)(signed char)x << "!\n"; unsigned char -> char -> int, return -1
   ```
+
+* function declaration vs prototype [ref](https://stackoverflow.com/questions/18820751/identifier-list-vs-parameter-type-list-in-c)
+  * A non-prototype declaration does not say anything about parameters.
+  * Prototype is a declaration that describes the number and the types of function parameters.
+  ```C
+  int foo(); //declaration 
+  int foo(void); //prototype 
+  int foo(int a, double b); //prototype
+  int foo(int, double); //prototype
+  ```
+
