@@ -3,7 +3,7 @@
   * INCLUDING Logical AND operator `&&`, Logical OR operator `||`, Conditional operator `?`
 * For class `iteration_statement`
   * constructor for both `While` and `Do While` are BOTH **Expression** **FIRST**, then statement
-* Scope for `for`,`while` loop\
+* Scope for `for`,`while` loop [ref](https://en.cppreference.com/w/cpp/language/for)
     * As is the case with `while` loop, if statement is a single statement (not a compound statement), the scope of variables declared in it is limited to the loop body as if it was a compound statement.
   
      ```C
