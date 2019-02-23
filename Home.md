@@ -4,10 +4,17 @@
 * For class `iteration_statement`
   * constructor for both `While` and `Do While` are BOTH **Expression** **FIRST**, then statement
 * Scope for `for`,`while` loop\
-  As is the case with `while` loop, if statement is a single statement (not a compound statement), the scope of variables declared in it is limited to the loop body as if it was a compound statement.
-
-   ```C
-   for (;;)
-       int n;
-   // n out of scope
-   ```
+    * As is the case with `while` loop, if statement is a single statement (not a compound statement), the scope of variables declared in it is limited to the loop body as if it was a compound statement.
+  
+     ```C
+     for (;;)
+         int n;
+     // n out of scope
+     ```
+  * While in C++, the scope of the init-statement and the scope of statement are one and the same, in C the scope of statement is __nested within__ the scope of init-statement:
+     ```C
+     for (int i = 0; ; ) {
+         long i = 1;   // valid C, invalid C++
+         // ...
+     }
+     ```
