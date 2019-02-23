@@ -29,7 +29,7 @@
   * A non-prototype declaration does not say anything about parameters.
   * Prototype is a declaration that describes the number and the types of function parameters.
   ```C
-  int foo(); //declaration 
+  int foo(); //declaration, It means that foo take an __unspecified number of arguments__
   int foo(void); //prototype 
   int foo(int a, double b); //prototype
   int foo(int, double); //prototype
