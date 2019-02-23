@@ -18,3 +18,9 @@
          // ...
      }
      ```
+* type cast are **RIGHT**_associative
+  ```C
+  unsigned char x= 255;
+  std::cout << (int)x << "!\n"; // unsigned char ->  unsigned int -> int (NOT SURE, default case), return 255
+  std::cout << (int)(signed char)x << "!\n"; unsigned char -> char -> int, return -1
+  ```
