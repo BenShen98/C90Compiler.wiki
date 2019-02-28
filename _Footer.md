@@ -2,4 +2,5 @@
 [dragon book](http://www.mheidari.me/sites/default/files/book/Compilers%2C%20Principles%2C%20Techniques%20and%20Tools.pdf)\
 [mips spec](https://github.com/BenShen98/mips/blob/master/ref/mips-iv.pdf)\
 [mips stack & function call](https://www.cs.swarthmore.edu/~newhall/cs75/s09/spim_mips_intro.html)\
-[mips call convention*](https://courses.cs.washington.edu/courses/cse410/09sp/examples/MIPSCallingConventionsSummary.pdf)
+[mips call convention*](https://courses.cs.washington.edu/courses/cse410/09sp/examples/MIPSCallingConventionsSummary.pdf)\
+[mips assembly .attribute](https://learnxinyminutes.com/docs/mips/)
