@@ -12,5 +12,5 @@ If both input and output are NONE, the function __MUST__ invotaked by `mp()`, __
 | declarator | none | name |
 | initializer | type | none |
 | __(from expression)__ <br> assignment_expression | NONE | NONE | call `mp()`, check if is type 2, **ignore** code like `{1+2}`
-| __(from assignment_expression )__ <br> assignment_expression | NONE | NONE | call `mp(Result&)`
+| __(from assignment_expression/ initializer )__ <br> assignment_expression | NONE | NONE | call `mp(Result&)`
 
