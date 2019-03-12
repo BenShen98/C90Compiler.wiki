@@ -18,12 +18,14 @@
          // ...
      }
      ```
-* type cast are **RIGHT**_associative
+* type cast are **RIGHT**_associative (its actaully implemetation defined)
   ```C
   unsigned char x= 255;
   std::cout << (int)x << "!\n"; // unsigned char ->  unsigned int -> int (NOT SURE, default case), return 255
   std::cout << (int)(signed char)x << "!\n"; unsigned char -> char -> int, return -1
   ```
+>ISO/IEC 9899:TC3 6.3.1.4\
+>As discussed earlier, whether a ‘plain’ char is treated as signed is implementation-defined
 
 * function declaration vs prototype [ref](https://stackoverflow.com/questions/18820751/identifier-list-vs-parameter-type-list-in-c)
   * A non-prototype declaration does not say anything about parameters.
