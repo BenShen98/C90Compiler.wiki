@@ -1,3 +1,13 @@
+# guideline for the result field
+1.  C Statement should only use `mp()` without argument.
+2. C expression should only use `mp(Result& result)`.
+3. In expression, both `id` and `freeable` are always used
+4. When handling type, only `type` field is used
+5. Type is only passed in AST during delcartion, it should stay within the `Mp` class
+
+## Benefit
+
+
 # The table below shows the interface for mp function.
 
 If both input and output are NONE, the function __MUST__ invotaked by `mp()`, __not__ `mp(Result& result)`
