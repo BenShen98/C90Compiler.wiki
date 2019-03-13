@@ -6,7 +6,12 @@
 5. Type is only passed in AST during delcartion, it should stay within the `Mp` class
 
 ## Benefit
-
+Because of 1,2 statement like below will produce node in AST, but will not be evaluated nor produce any output (expect warnings). Because the `statement` uses `mp()` method, will not invoke `mp(Result& result)` method.
+```C
+{
+   1+5<<2;
+}
+```
 
 # The table below shows the interface for mp function.
 
