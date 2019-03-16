@@ -45,6 +45,8 @@ If both input and output are NONE, the function __MUST__ invotaked by `mp()`, __
 | __(from assignment_expression/ initializer )__ <br> assignment_expression | id, type | NONE | call `mp(Result&)`
 | conditional_expression |id, type | |
 | algebra | id, type |
+| declarator | type |
+
 
 
 
