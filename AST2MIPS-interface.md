@@ -15,6 +15,7 @@ Below are classes with sepcial case:
 | declaration | | type | not sure why return type (`declaration_specifiers ';'`)
 | init_declarator| type |
 | declarator | | str | need refactor |
+| declarator | type?? | str?? | need to refactor (function) |
 | direct_declarator | | str | need refactor |
 | initializer | id |
 
