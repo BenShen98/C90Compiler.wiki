@@ -9,12 +9,13 @@
 7. `mp(Result& result)` hint is used as output, `mp(Result& para)` hint is used as intput
 
 Below are classes with sepcial case:
+* whenever mention id, it also implies `id` AND `bool freeable` field are used.
 
 | class name | input | output | remark |
 |-------|-------|--------------|------|
 | declaration | | type | not sure why return type (`declaration_specifiers ';'`)
 | init_declarator| type |
-| declarator | | str | need refactor |
+| declarator | type | id | need refactor |
 | declarator | type?? | str?? | need to refactor (function) |
 | direct_declarator | | str | need refactor |
 | initializer | id |
