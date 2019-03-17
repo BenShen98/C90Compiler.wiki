@@ -15,8 +15,8 @@
 |-------|-------|--------------|------|
 | declaration | | type | not sure why return type (`declaration_specifiers ';'`)
 | init_declarator| type |
-| declarator | type | id | 
-| direct_declarator | type | id| (currenlty only pass info from declarator down) | 
+| declarator | basic_type | type, identifier, (size vector if is array) | 
+| direct_declarator | basic_type | type, identifier, (size vector if is array) | (currenlty only pass info from declarator down) | 
 | initializer | id |
 
 
