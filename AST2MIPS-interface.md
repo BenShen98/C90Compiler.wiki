@@ -19,7 +19,8 @@
 | direct_declarator | basic_type | type, identifier, (size vector if is array) | (currenlty only pass info from declarator down) | 
 | initializer | id |
 
-
+## remark
+parameter_type_list is treaded as statement, i.e. use `mp()`
 
 ## Benefit
 Because of 1,2 statement like below will produce node in AST, but will not be evaluated nor produce any output (expect warnings). Because the `statement` uses `mp()` method, will not invoke `mp(Result& result)` method.
