@@ -5,4 +5,5 @@
 [mips stack & function call](https://www.cs.swarthmore.edu/~newhall/cs75/s09/spim_mips_intro.html)\
 [mips call convention*](https://courses.cs.washington.edu/courses/cse410/09sp/examples/MIPSCallingConventionsSummary.pdf)\
 [mips assembly .attribute](https://learnxinyminutes.com/docs/mips/)\
-[mips float](http://www.ece.lsu.edu/ee4720/2014/lfp.s.html)
+[mips float](http://www.ece.lsu.edu/ee4720/2014/lfp.s.html)\
+[PIC code](https://www.linux-mips.org/wiki/PIC_code)
