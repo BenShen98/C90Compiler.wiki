@@ -16,8 +16,8 @@
 | declaration | | type | not sure why return type (`declaration_specifiers ';'`)
 | init_declarator| type |
 | declarator | basic_type | type, identifier, (size vector if is array) | 
-| direct_declarator | basic_type | type, identifier, (size vector if is array) | (currenlty only pass info from declarator down) | 
-| initializer | id |
+| direct_declarator | basic_type | type, identifier, (size vector if is array) | return VOID to indicate is function declaration | 
+| primary_expression | type | id, type, str | May receive type=VOID as input from postfix_expression to indicate is function call, only return str|
 
 ## remark
 parameter_type_list is treaded as statement, i.e. use `mp()`
