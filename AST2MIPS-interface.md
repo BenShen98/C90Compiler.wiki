@@ -17,8 +17,8 @@
 | init_declarator| type |
 | declarator | basic_type | type, identifier, (size vector if is array) | 
 | direct_declarator | basic_type | type, identifier, (size vector if is array) | return VOID to indicate is function declaration | 
-| primary_expression | type | id, type, str | May receive type=VOID as input from postfix_expression to indicate is function call, only return str|
-| conditional_expression | | use id field for compile time constant | | passdown VOID to `conditional_expression` to indicate it's run time expression
+| primary_expression | type | id, type, str | May receive `TYPE_VOID`, in such case return str for `IDENTIFIER` (func name), reutrn constant through `id` for `conditional_expression` |
+| conditional_expression | | use id field for compile time constant | passdown `TYPE_VOID` to `conditional_expression` to indicate it's run time expression
 
 ## remark
 parameter_type_list is treaded as statement, i.e. use `mp()`
